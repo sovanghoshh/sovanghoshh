@@ -57,6 +57,9 @@ I enjoy the engineering challenge between a model or idea and a **working system
 
 ## 🧪 Experience
 
+### 🏭 Industrial Steel-Plant Data Streaming & Monitoring Platform
+Built an end-to-end industrial data pipeline for steel-manufacturing operations using Python, Apache Kafka, MongoDB, and FastAPI. Developed a CSV-based ingestion workflow that streams industrial sensor and process data through Kafka, using the industrial.heat.data topic in KRaft mode. Implemented real-time data consumption and storage in MongoDB. Developed a FastAPI backend with REST APIs and WebSocket-based live updates, integrated with a React frontend for real-time monitoring. 
+
 ### ⚙️ Industrial IIoT & Predictive Maintenance
 **Iquester Solutions LLP — Software Developer Intern**
 
@@ -66,11 +69,15 @@ Built a real-time industrial data pipeline using **Python, MQTT (EMQX Cloud), an
 
 ## 📌 Featured Projects
 
-### 🤖 MinuteMate — AI-Powered Async Meeting Agent
-Built a Chrome Extension that captures meeting audio and sends it to a **FastAPI** backend, where **OpenAI Whisper** handles transcription and **Google Gemini** generates structured notes and action items. Automated task delivery into **GitHub Issues, Notion, and Slack** through their APIs.
+### 🔎 Gleam — AI-Powered Semantic Search
+
+Built a React/Vite app and Chrome extension that finds relevant webpage or document passages from natural-language queries, even when the exact wording is forgotten. A Node.js backend uses Gemini 2.5 Flash to rank passages and select supporting sentences, then Gleam maps matches back to the original text for contextual highlighting.
 
 ### 📊 Statistical Analysis of Immigration Across U.S. Borders
 Analyzed **402,318 Bureau of Transportation Statistics observations** across 14 U.S. states using a dual-border, state-level ML framework. Benchmarked **CatBoost, LightGBM, XGBoost, and OLS**, with lag/rolling features and statistical validation. Best reported result: **R² = 0.848** with a feature-augmented CatBoost model.
+
+### 🤖 MinuteMate — AI-Powered Async Meeting Agent
+Built a Chrome Extension that captures meeting audio and sends it to a **FastAPI** backend, where **OpenAI Whisper** handles transcription and **Google Gemini** generates structured notes and action items. Automated task delivery into **GitHub Issues, Notion, and Slack** through their APIs.
 
 ### ⚖️ EquiEval — Ethical ML for Employee Performance Evaluation
 Built an ordinal performance-classification pipeline using **Random Forest, XGBoost, and CatBoost**, with **VIF/RFE feature selection** and **ADASYN** for class imbalance. Compared six GridSearchCV-tuned model-feature scenarios and used **bootstrap resampling and pairwise significance testing** rather than relying on raw accuracy alone.
