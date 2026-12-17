@@ -58,6 +58,7 @@ I enjoy the engineering challenge between a model or idea and a **working system
 ## 🧪 Experience
 
 ### 🏭 Industrial Steel-Plant Data Streaming & Monitoring Platform
+**Metallon Innovations LLP — Software Developer Intern**
 Built an end-to-end industrial data pipeline for steel-manufacturing operations using Python, Apache Kafka, MongoDB, and FastAPI. Developed a CSV-based ingestion workflow that streams industrial sensor and process data through Kafka, using the industrial.heat.data topic in KRaft mode. Implemented real-time data consumption and storage in MongoDB. Developed a FastAPI backend with REST APIs and WebSocket-based live updates, integrated with a React frontend for real-time monitoring. 
 
 ### ⚙️ Industrial IIoT & Predictive Maintenance
